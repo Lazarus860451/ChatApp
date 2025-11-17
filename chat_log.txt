@@ -1,0 +1,20 @@
+=== Chat Server Started ===
+[Received]: PING
+[Sent]: PONG
+[Received]: GETLOG
+[Sent]: === CHAT HISTORY ===
+=== Chat Server Started ===
+[Received]: PING
+[Sent]: PONG
+[Received]: GETLOG
+=== END OF HISTORY ===
+[Received]: PING
+[Sent]: PONG
+[Received]: PING
+[Sent]: PONG
+[Received]: PING
+[Sent]: PONG
+[2025-11-17 18:51:48.233][System]: === Chat Server Started ===
+[2025-11-17 18:52:05.008][System]: Client connected from: 127.0.0.1
+[2025-11-17 18:52:05.010][Received]: PING
+[2025-11-17 18:52:05.012][Sent]: PONG
